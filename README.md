@@ -1,18 +1,20 @@
 **English** | [日本語](README.ja.md)
 
-# top-down-readable
+# sunyomi
 
-An AI agent skill that structures explanations, design proposals, reviews, and multi-question replies so readers can move strictly from top to bottom without scrolling back and forth.
+An AI agent skill that structures explanations, design proposals, reviews, and multi-question replies so readers can move smoothly from top to bottom without scrolling back and forth.
+
+*The name **sunyomi** (すんよみ) comes from the Japanese sense of reading smoothly straight down from top to bottom ("sunnari yomu") without getting tripped up.*
 
 ---
 
-## Why Top-Down Readable?
+## Why sunyomi?
 
 AI assistants often split helpful replies into separate buckets: a glossary at the top, a comparison table in the middle, and a list of confirmation questions at the bottom.
 
 That layout forces the reader's eyes to jump up to check a term, jump back to compare options, and jump down to answer questions. Every jump breaks focus and makes complex decisions feel harder than they really are.
 
-**`top-down-readable`** teaches AI agents to write in one continuous path from top to bottom—working in English, Japanese, or any other language—while explicitly stepping aside for reference documents meant for random-access lookup.
+**`sunyomi`** teaches AI agents to write in one continuous path from top to bottom—working in English, Japanese, or any other language—while explicitly stepping aside for reference documents meant for random-access lookup.
 
 ---
 
@@ -86,24 +88,24 @@ If you choose Mode X, we can also save a backup of the previous file automatical
 ### Option 1: skills CLI (recommended)
 
 ```bash
-npx skills add sebanne1225/top-down-readable
+npx skills add sebanne1225/sunyomi
 ```
 
-Installs the skill from `skills/top-down-readable/` using the [skills.sh](https://skills.sh) CLI.
+Installs the skill from `skills/sunyomi/` using the [skills.sh](https://skills.sh) CLI.
 
 ### Option 2: Claude Code Plugin
 
 ```bash
-claude plugin marketplace add sebanne1225/top-down-readable
-claude plugin install top-down-readable@top-down-readable
+claude plugin marketplace add sebanne1225/sunyomi
+claude plugin install sunyomi@sunyomi
 ```
 
 ### Option 3: Manual Copy / Git Clone
 
-Clone the repository and copy `skills/top-down-readable/` into your AI agent's skills directory (for example, `.claude/skills/` or `.agents/skills/`):
+Clone the repository and copy `skills/sunyomi/` into your AI agent's skills directory (for example, `.claude/skills/` or `.agents/skills/`):
 
 ```bash
-git clone https://github.com/sebanne1225/top-down-readable.git
+git clone https://github.com/sebanne1225/sunyomi.git
 ```
 
 ---
@@ -111,12 +113,12 @@ git clone https://github.com/sebanne1225/top-down-readable.git
 ## Repository Structure
 
 ```text
-top-down-readable/
+sunyomi/
 ├── .claude-plugin/
 │   ├── marketplace.json          # Claude Code marketplace manifest
 │   └── plugin.json               # Claude Code plugin metadata
 ├── skills/
-│   └── top-down-readable/
+│   └── sunyomi/
 │       ├── LICENSE.txt           # MIT License (bundled with the skill)
 │       └── SKILL.md              # Skill instructions (Agent Skills format)
 ├── .gitignore

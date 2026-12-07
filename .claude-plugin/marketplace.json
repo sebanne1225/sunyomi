@@ -1,21 +1,21 @@
 {
-  "name": "top-down-readable",
+  "name": "sunyomi",
   "owner": {
     "name": "sebanne1225"
   },
   "metadata": {
-    "description": "AI agent skill for top-down readable writing: jargon-free opening summary, inline definitions, inline confirmation questions, and dependency-ordered sections.",
+    "description": "sunyomi: AI agent skill for smooth top-down reading — jargon-free opening summary, inline definitions, inline confirmation questions, and dependency-ordered sections.",
     "version": "0.1.0"
   },
   "plugins": [
     {
-      "name": "top-down-readable",
-      "description": "Structure explanations, design proposals, reviews, and multi-question replies so readers can move strictly from top to bottom without jumping around.",
+      "name": "sunyomi",
+      "description": "Structure explanations, design proposals, reviews, and multi-question replies so readers can move smoothly from top to bottom without jumping around.",
       "source": "./",
       "strict": false,
       "license": "MIT",
       "skills": [
-        "./skills/top-down-readable"
+        "./skills/sunyomi"
       ]
     }
   ]

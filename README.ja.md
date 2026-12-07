@@ -1,8 +1,10 @@
 [English](README.md) | **日本語**
 
-# top-down-readable
+# sunyomi（すんよみ）
 
-AI の説明・設計提案・レビュー・複数の確認質問を含む返答を、**視線を上下に往復させず、上から下へ一本道で読める構成**に整えるための AI エージェント向けスキルです。
+AI の説明・設計提案・レビュー・複数の確認質問を含む返答を、**視線を上下に往復させず、上から下へすんなり一本道で読める構成**に整えるための AI エージェント向けスキルです。
+
+名前の **sunyomi（すんよみ）** は、途中で引っかからずに「すんなり読む」「スンッと上から読める」という読み心地に由来しています。
 
 ---
 
@@ -12,7 +14,7 @@ AI の返答は親切心から「冒頭に用語集・中盤に比較表・末�
 
 しかしこの形だと、読み手は用語を確認しに上へ戻り、選択肢を見比べてから下へ飛び、また上へ戻って判断材料を読み直すことになります。視線が往復するたびに思考が途切れ、本来よりもずっと疲れてしまいます。
 
-**`top-down-readable`** は、AI の出力を「前の段が次の段の前提になる一本道」に保つための小さな構成ルールです。スキル本体（`skills/top-down-readable/SKILL.md`）は英語で記述しており、日本語・英語どちらの会話でも機能します。
+**`sunyomi`** は、AI の出力を「前の段が次の段の前提になる一本道」に保つための小さな構成ルールです。スキル本体（`skills/sunyomi/SKILL.md`）は英語で記述しており、日本語・英語どちらの会話でも機能します。
 
 ---
 
@@ -89,24 +91,24 @@ Q2. バックアップは自動にしますか？
 ### 方法 1: skills CLI（推奨）
 
 ```bash
-npx skills add sebanne1225/top-down-readable
+npx skills add sebanne1225/sunyomi
 ```
 
-[skills.sh](https://skills.sh) の CLI を通じて `skills/top-down-readable/` を導入します。
+[skills.sh](https://skills.sh) の CLI を通じて `skills/sunyomi/` を導入します。
 
 ### 方法 2: Claude Code プラグイン
 
 ```bash
-claude plugin marketplace add sebanne1225/top-down-readable
-claude plugin install top-down-readable@top-down-readable
+claude plugin marketplace add sebanne1225/sunyomi
+claude plugin install sunyomi@sunyomi
 ```
 
 ### 方法 3: 手動コピー / git clone
 
-リポジトリをクローンし、`skills/top-down-readable/` をご利用の AI エージェントのスキルフォルダ（`.claude/skills/` や `.agents/skills/` など）へコピーします。
+リポジトリをクローンし、`skills/sunyomi/` をご利用の AI エージェントのスキルフォルダ（`.claude/skills/` や `.agents/skills/` など）へコピーします。
 
 ```bash
-git clone https://github.com/sebanne1225/top-down-readable.git
+git clone https://github.com/sebanne1225/sunyomi.git
 ```
 
 ---
@@ -114,12 +116,12 @@ git clone https://github.com/sebanne1225/top-down-readable.git
 ## リポジトリ構成
 
 ```text
-top-down-readable/
+sunyomi/
 ├── .claude-plugin/
 │   ├── marketplace.json          # Claude Code マーケットプレイス定義
 │   └── plugin.json               # Claude Code プラグインメタデータ
 ├── skills/
-│   └── top-down-readable/
+│   └── sunyomi/
 │       ├── LICENSE.txt           # MIT ライセンス（スキル同梱用）
 │       └── SKILL.md              # スキル本体（Agent Skills 形式・英語）
 ├── .gitignore

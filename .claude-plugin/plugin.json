@@ -1,15 +1,16 @@
 {
-  "name": "top-down-readable",
+  "name": "sunyomi",
   "version": "0.1.0",
-  "description": "Structure AI explanations, design proposals, reviews, and multi-question replies so readers can move strictly from top to bottom without jumping around.",
+  "description": "sunyomi: structure AI explanations, design proposals, reviews, and multi-question replies so readers can move smoothly from top to bottom without jumping around.",
   "author": {
     "name": "sebanne",
     "url": "https://github.com/sebanne1225"
   },
-  "homepage": "https://github.com/sebanne1225/top-down-readable",
-  "repository": "https://github.com/sebanne1225/top-down-readable",
+  "homepage": "https://github.com/sebanne1225/sunyomi",
+  "repository": "https://github.com/sebanne1225/sunyomi",
   "license": "MIT",
   "keywords": [
+    "sunyomi",
     "writing",
     "communication",
     "readability",

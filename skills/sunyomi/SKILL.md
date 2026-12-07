@@ -1,8 +1,8 @@
 ---
-name: top-down-readable
+name: sunyomi
 description: >
   Structure explanations, design proposals, reviews, and multi-question replies
-  so the reader can move strictly from top to bottom in one continuous flow.
+  so the reader can move smoothly from top to bottom in one continuous flow.
   Use whenever writing reports, architecture proposals, RFCs, or responses
   that introduce unfamiliar terms, trade-offs, or confirmation questions
   (in English, Japanese, or any other language).
@@ -11,10 +11,10 @@ license: MIT
 metadata:
   author: sebanne1225
   version: "0.1.0"
-  tags: writing, communication, readability, ux, japanese, english
+  tags: sunyomi, writing, communication, readability, ux, japanese, english
 ---
 
-# Top-Down Readable Writing
+# sunyomi — Top-Down Readable Writing
 
 Stop forcing readers to scroll up to a glossary or down to a question list.
 A reader loses momentum the moment they have to jump around a document to reconstruct context.
