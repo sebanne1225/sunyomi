@@ -1,0 +1,22 @@
+{
+  "name": "top-down-readable",
+  "version": "0.1.0",
+  "description": "Structure AI explanations, design proposals, reviews, and multi-question replies so readers can move strictly from top to bottom without jumping around.",
+  "author": {
+    "name": "sebanne",
+    "url": "https://github.com/sebanne1225"
+  },
+  "homepage": "https://github.com/sebanne1225/top-down-readable",
+  "repository": "https://github.com/sebanne1225/top-down-readable",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "communication",
+    "readability",
+    "ux",
+    "agent-skills",
+    "claude-code",
+    "japanese",
+    "english"
+  ]
+}
