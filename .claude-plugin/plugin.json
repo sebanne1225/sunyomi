@@ -9,6 +9,7 @@
   "homepage": "https://github.com/sebanne1225/sunyomi",
   "repository": "https://github.com/sebanne1225/sunyomi",
   "license": "MIT",
+  "icon": "./assets/sunyomi-icon.png",
   "keywords": [
     "sunyomi",
     "writing",

@@ -2,6 +2,8 @@
 
 # sunyomi（すんよみ）
 
+![sunyomi（すんよみ）— AI の長文回答を上から下へ一本道で読めるようにするスキル](assets/sunyomi-banner-jp.png)
+
 AI の説明・設計提案・レビュー・複数の確認質問を含む返答を、**視線を上下に往復させず、上から下へすんなり一本道で読める構成**に整えるための AI エージェント向けスキルです。
 
 名前の **sunyomi（すんよみ）** は、途中で引っかからずに「すんなり読む」「スンッと上から読める」という読み心地に由来しています。
@@ -120,6 +122,10 @@ sunyomi/
 ├── .claude-plugin/
 │   ├── marketplace.json          # Claude Code マーケットプレイス定義
 │   └── plugin.json               # Claude Code プラグインメタデータ
+├── assets/
+│   ├── sunyomi-banner-jp.png     # 日本語 README 用バナー画像
+│   ├── sunyomi-icon.png          # スクエアアイコン（512×512）
+│   └── sunyomi-ogp-en.png        # 英語 README 用バナー / OGP 画像
 ├── skills/
 │   └── sunyomi/
 │       ├── LICENSE.txt           # MIT ライセンス（スキル同梱用）

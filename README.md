@@ -2,6 +2,8 @@
 
 # sunyomi
 
+![sunyomi — Make AI answers read smoothly from top to bottom](assets/sunyomi-ogp-en.png)
+
 An AI agent skill that structures explanations, design proposals, reviews, and multi-question replies so readers can move smoothly from top to bottom without scrolling back and forth.
 
 *The name **sunyomi** (すんよみ) comes from the Japanese sense of reading smoothly straight down from top to bottom ("sunnari yomu") without getting tripped up.*
@@ -117,6 +119,10 @@ sunyomi/
 ├── .claude-plugin/
 │   ├── marketplace.json          # Claude Code marketplace manifest
 │   └── plugin.json               # Claude Code plugin metadata
+├── assets/
+│   ├── sunyomi-banner-jp.png     # Japanese README banner
+│   ├── sunyomi-icon.png          # Square plugin icon (512x512)
+│   └── sunyomi-ogp-en.png        # English README banner / OGP
 ├── skills/
 │   └── sunyomi/
 │       ├── LICENSE.txt           # MIT License (bundled with the skill)
